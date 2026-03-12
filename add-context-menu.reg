@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\*\shell\Resize1200]
+@="Resize to 1200px"
+"Icon"="\"C:\\Python39\\python.exe\""
+
+[HKEY_CLASSES_ROOT\*\shell\Resize1200\command]
+@="\"C:\\Python39\\python.exe\" \"C:\\Tools\\resize1200\\resize1200.py\" \"%1\" %*"
